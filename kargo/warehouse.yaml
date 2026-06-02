@@ -6,5 +6,5 @@ metadata:
 spec:
   subscriptions:
   - image:
-      repoURL: ghcr.io/<user>/guestbook
+      repoURL: ghcr.io/ciscoy2g17/guestbook
       discoveryLimit: 5

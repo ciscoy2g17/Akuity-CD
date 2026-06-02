@@ -24,7 +24,7 @@ spec:
     spec:
       project: default
       source:
-        repoURL: https://github.com/<repo>
+        repoURL: https://github.com/ciscoy2g17/Akuity-CD
         targetRevision: env/{{env}}
         path: .
       destination:
